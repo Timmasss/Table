@@ -1,0 +1,19 @@
+*{
+    text-align: center;
+}
+th{
+    background-color: lightblue;
+
+}
+table{
+    width:2000px;
+    height:1000px;
+}
+.firstchild{
+    position:sticky;
+    top:0;
+}
+.secondchild{
+    position: sticky;
+    left:0;
+}

@@ -1,0 +1,89 @@
+*{
+    text-align: center;
+}
+.prices{
+    display: flex;
+    gap:10px;
+    justify-content: center;
+    margin-top:15px;
+    height:500px;
+}
+.one{
+    border:solid 1px black;
+    border-radius:8%;
+    height:370px;
+    cursor:pointer;
+    transition-duration: 1s;
+    background-color: aliceblue;
+}
+.line1{
+    background-color: palevioletred;
+    height:2px;
+    width:auto;
+}
+.b1{
+    background-color:palevioletred;
+}
+.two{
+    border:solid 1px black;
+    border-radius:8%;
+    height:370px;
+    cursor:pointer;
+    transition-duration: 1s;
+    background-color: aliceblue;
+}
+.line2{
+    background-color: darkgoldenrod;
+    height:2px;
+    width:auto;
+}
+.b2{
+    background-color:darkgoldenrod;
+}
+.three{
+    border:solid 1px black;
+    border-radius:8%;
+    height:370px;
+    cursor:pointer;
+    transition-duration: 1s;
+    background-color: aliceblue;
+}
+.line3{
+    background-color:cornflowerblue;
+    height:2px;
+    width:auto;
+}
+.b3{
+    background-color:cornflowerblue;
+}
+.four{
+    border:solid 1px black;
+    border-radius:8%;
+    height:370px;
+    cursor:pointer;
+    transition-duration: 1s;
+    background-color: aliceblue;
+}
+.line4{
+    background-color: green;
+    height:2px;
+    width:auto;
+}
+.b4{
+    background-color:green;
+}
+.p{
+    color:#B5B5BD;
+}
+.one:hover{
+    transform:scale(1.2);
+}
+.two:hover{
+    transform:scale(1.2);
+}
+.three:hover{
+    transform:scale(1.2);
+}
+.four:hover{
+    transform:scale(1.2 );
+}
